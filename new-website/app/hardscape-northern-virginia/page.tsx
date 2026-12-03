@@ -58,7 +58,7 @@ export default function HardscapePage() {
               <p className="text-green/70 mt-6 max-w-3xl lg:text-lg leading-relaxed">
                 <V
                   c={<>Sunrise creates stylish and functional hardscapes with the highest quality workmanship and time-tested methods. With ICPI certification and a track record going back to 1986, Sunrise delivers exceptional results for you to enjoy forever.</>}
-                  n={<>We handle hardscape design and installation from the first site visit to the last joint: patios, walkways and stone steps, retaining and seat walls, fire pits and outdoor kitchens. We install pavers more than anything else, along with flagstone and bluestone. Natural stone is set on a poured concrete base rather than gravel, so it is worth talking through both before you choose. Everything we build carries a one-year workmanship warranty.</>}
+                  n={<>We handle hardscape design and installation from the first walk of your property to the last joint: patios, walkways and stone steps, retaining and seat walls, fire pits, and outdoor kitchens. We install pavers more than anything else, along with flagstone and bluestone. Natural stone is set on a poured concrete base rather than gravel, so we’ll talk through both with you before you choose. Everything we build carries a one-year workmanship warranty.</>}
                 />
               </p>
             </div>
@@ -102,7 +102,7 @@ export default function HardscapePage() {
             <p className="text-green/70 text-lg leading-relaxed">
               <V
                 c={<>The same walk from the same spot: the new base going in, and the finished flagstone a few weeks later.</>}
-                n={<>The same walk from the same spot: the new base going in, then the finished flagstone a few weeks later. Once the stone is down, nobody sees the base again. It is still the part that decides whether the walk stays level.</>}
+                n={<>The same walk from the same spot: the new base going in, then the finished flagstone a few weeks later. Once the stone is down, nobody sees the base again, but it’s the part that decides whether the walk stays level.</>}
               />
             </p>
           </div>

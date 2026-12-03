@@ -52,7 +52,7 @@ export default function AboutHero() {
           <p className="text-cream leading-relaxed">
             <V
               c={<>Since 1986, we&apos;ve been more than just a landscaping company — we&apos;re a passionate collective of outdoor artists, plant enthusiasts, and design dreamers who love transforming spaces and bringing smiles to our clients&apos; faces.</>}
-              n={<>Sunrise has been a family-owned landscaping company since 1986, building and caring for landscapes across Northern Virginia from our home base in Sterling. The job is still the one we started with: make the view from your driveway one you&apos;re glad to come home to.</>}
+              n={<>Sunrise has been a family-owned landscaping company since 1986, building and caring for landscapes across Northern Virginia from our home base in Sterling. We work for homeowners and property managers alike, and the goal is the same for both: a property people are glad to arrive at.</>}
             />
           </p>
         </div>

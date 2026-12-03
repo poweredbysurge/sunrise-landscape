@@ -212,7 +212,7 @@ export default function FeaturedWorkCarousel({
             <p className="text-green/60 leading-relaxed mb-7">
               <V
                 c={<>Each project we undertake is a reflection of bold creativity and refined elegance. Every space we create is carefully tailored to embody our clients&apos; unique vision while pushing the boundaries of modern landscape design.</>}
-                n={<>A few finished projects from Vienna, Great Falls, Oakton and Leesburg, each one a landscape design built around how the family uses the yard. Open any one to see the full set of photos.</>}
+                n={<>A few finished projects from Vienna, Great Falls, Oakton, and Leesburg, each one a landscape design built around how the family uses the yard. Open any one to see the full set of photos.</>}
               />
             </p>
             <Link

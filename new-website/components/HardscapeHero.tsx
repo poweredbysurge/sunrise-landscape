@@ -44,7 +44,7 @@ export default function HardscapeHero() {
             <p className="text-green/70 text-lg leading-relaxed mb-8">
               <V
                 c={<>As experts in hardscape design, we specialize in crafting beautiful, functional outdoor environments. From integrated walkways and driveways that connect your landscape, to retaining walls that maximize usable space. We bring structure and elegance to your yard.</>}
-                n={<>Sunrise has been building patios, walkways, driveways, retaining walls, steps and fire features across Northern Virginia since 1986, with our own crews. Most hardscape problems start below the surface, so that is where our hardscape installation starts too. We work across Loudoun and Fairfax counties, including Leesburg, Ashburn, Herndon, Reston and Great Falls.</>}
+                n={<>We design and build patios, walkways, driveways, retaining walls, steps, and fire features across Northern Virginia, and we have since 1986, with our own crews. Most hardscape problems start below the surface, so that’s where our hardscape installation starts too. We work across Loudoun and Fairfax counties, including Leesburg, Ashburn, Herndon, Reston, and Great Falls.</>}
               />
             </p>
             <div className="flex flex-wrap gap-4">

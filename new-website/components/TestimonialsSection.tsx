@@ -108,7 +108,7 @@ export default function TestimonialsSection({ testimonials }: { testimonials: Te
             <p className="text-green/55 leading-relaxed mb-7">
               <V
                 c={<>Choosing a licensed landscaping team ensures your investment is backed by expertise, safety standards, and professionalism. While others may offer lower prices, our certifications guarantee your project is completed correctly the first time.</>}
-                n={<>Sunrise holds a Class A contractor&apos;s license, is fully insured and backs its workmanship with a one-year warranty. The best description of working with us comes from the people we&apos;ve worked for.</>}
+                n={<>Sunrise holds a Class A contractor’s license, is fully insured, and backs its workmanship with a one-year warranty. The best description of working with us comes from the people we’ve worked for.</>}
               />
             </p>
             <div className="flex items-center gap-3">

@@ -5,11 +5,11 @@ import Image from 'next/image'
 import { V } from '@/components/preview/CopyVersion'
 
 const EXPECT = [
-  ['High standards', 'We have worked in the same Northern Virginia communities since 1986, and our name stays on every job long after the crew leaves.'],
-  ['Communication', 'You hear what happens next and what we need from you before you have to ask.'],
-  ['Attention to detail', 'Joints, edges, grades and plant spacing get checked before we call a job finished.'],
-  ['Timing', 'We give you an honest start date and tell you early if the weather moves it.'],
-  ['Preparation', 'Every proposal follows a visit to your property, and we pull the permit when a project needs one.'],
+  ['High standards', 'We’ve worked in the same Northern Virginia communities since 1986, and our name stays on the work long after the crew leaves.'],
+  ['Communication', 'We tell you what happens next and what we need from you, so you’re never left wondering where things stand.'],
+  ['Attention to detail', 'Before we call a job finished, we check the joints, edges, grades, and plant spacing you’ll notice every day.'],
+  ['Timing', 'We give you an honest start date and let you know early if the weather moves it.'],
+  ['Preparation', 'Every proposal starts with a walk of your property, and we pull the permit when a project needs one.'],
 ]
 
 function Words({ text }: { text: string }) {
@@ -105,7 +105,7 @@ export default function DesigningForImpact() {
               </h2>
               <div className="max-w-xl">
                 <p className="text-cream/90 leading-relaxed mb-6" style={{ fontSize: 'clamp(1.05rem, 1.5vw, 1.3rem)' }}>
-                  <Words text="Most of what makes a project go well happens before our crew arrives and between the days they are on site. These are the five things we hold ourselves to on every property." />
+                  <Words text="Whether it’s your home or a property you manage, most of what makes a project go well happens before our crew arrives. These are the five things we hold ourselves to on every property." />
                 </p>
                 <ul className="space-y-3 text-left">
                   {EXPECT.map(([t, b]) => (

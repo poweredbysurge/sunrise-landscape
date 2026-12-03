@@ -88,7 +88,7 @@ export default function DesignApproachSection() {
             >
               <V
                 c={<>Transforming your outdoor space should be as enjoyable as the result. Our team brings enthusiasm and creativity to every project, making the journey fun while maintaining excellence. We celebrate perfect plant combinations just as eagerly as we tackle complex design challenges. With clear communication and attention to detail, we aim to exceed your expectations while creating lasting beauty. It&apos;s not just landscaping; it&apos;s about building lasting relationships with clients.</>}
-                n={<>A good project should be as easy to live through as it is to look at. We plan it with you on your property, tell you what happens next at each stage, and check the details before we call it finished: the joints, the edges, the grade and the spacing between plants. Sunrise holds a Class A contractor&apos;s license, and everything we build is backed by a one-year workmanship warranty.</>}
+                n={<>We walk the property with you before we plan anything, so the plan fits how the space gets used, whether that’s a backyard patio or the entrance to an office building. We tell you what happens next at each stage and check the details before we call a job finished: the joints, the edges, the grade, and the spacing between plants. Sunrise holds a Class A contractor’s license, and everything we build is backed by a one-year workmanship warranty.</>}
               />
             </p>
           </div>

@@ -62,22 +62,23 @@ export default function AboutPage() {
               </>}
               n={<>
                 <p>
-                  Our President, Mike Flickinger, puts it this way: most people see their landscape
-                  twice a day, pulling out of the driveway in the morning and pulling back in at night.
-                  If what you see is the soggy corner still on your to-do list, it follows you into the
-                  day. If it&apos;s a yard you&apos;re proud of, or the patio where you&apos;ll sit with a
-                  glass of wine after a long day, the day starts and ends differently. That second view
-                  is what we work for.
+                  Our President, Mike Flickinger, puts it this way: most people see their landscape at
+                  the start and end of the day, on the way out in the morning and on the way back at
+                  night. If what you see is the soggy corner still on your to-do list, it follows you into
+                  the day. If it’s a landscape you’re proud of, or the patio where you’ll sit with a glass
+                  of wine after a long day, the day starts and ends differently. That second view is what
+                  we work for.
                 </p>
                 <p>
-                  Sunrise started in 1986 with a truck, a small crew and a simple standard: build
-                  landscapes we would want in our own yards. The crews are bigger now and the projects run
-                  from townhome lots to multi-acre estates, but the standard hasn&apos;t moved.
+                  Sunrise started in 1986 with a truck, a small crew, and a simple standard: build
+                  landscapes we would want in our own yards. The crews are bigger now, and the work runs
+                  from townhome lots and multi-acre estates to office properties and HOA common areas,
+                  but the standard hasn’t moved.
                 </p>
                 <p>
-                  Today we design, build and maintain landscapes across more than fifteen Northern
+                  Today we design, build, and maintain landscapes across more than fifteen Northern
                   Virginia communities from our home base in Sterling. Patios and walls, planting,
-                  lighting, drainage and year-round maintenance all run through one company, and our
+                  lighting, drainage, and year-round maintenance all run through one company, and our
                   own crews do the work. When something needs attention after the job, you call the same
                   company that built it.
                 </p>
