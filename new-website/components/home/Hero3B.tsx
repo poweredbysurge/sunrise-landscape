@@ -84,7 +84,7 @@ export default function Hero3B() {
       <p className="text-cream/85 text-lg leading-relaxed max-w-xl">
         <V
           c={<>Year-round maintenance plans, plus outdoor living projects when you&apos;re ready. Family owned, serving Northern Virginia since 1986. We respond in minutes.</>}
-          n={<>Most days you see your yard twice: pulling out of the driveway in the morning and pulling back in at night. Sunrise is a family-owned landscaping company that has designed, built and cared for Northern Virginia landscapes since 1986, so that view is one you&apos;re glad to come home to.</>}
+          n={<>A well-cared-for landscape makes people feel welcome before they reach the front door. Since 1986, our family-owned company has helped Northern Virginia homeowners and property managers design, build, and maintain their outdoor spaces.</>}
         />
       </p>
       <div className="flex items-center gap-6 flex-wrap">

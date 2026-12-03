@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react'
 import { captureLeadContext, readLeadContext } from '@/lib/leads/context'
+import { V } from '@/components/preview/CopyVersion'
 
 type ServiceKey = 'maintenance' | 'project' | 'commercial' | 'notsure'
 
@@ -208,7 +209,7 @@ export default function InquiryForm() {
       {step === 1 && (
         <div className="flex flex-col gap-3.5 flex-1">
           <h2 className="text-green" style={{ fontSize: '1.9rem' }}>
-            What does your yard need?
+            <V c="What does your yard need?" n="How can we help with your property?" />
           </h2>
           <div className="flex flex-col gap-2.5">
             {SERVICES.map((s) => {

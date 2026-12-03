@@ -26,7 +26,8 @@ const SERVICES = [
   {
     heading: 'Commercial Landscaping',
     body: 'Transform your commercial property into a distinctive destination that welcomes, impresses, and adds value to your business investment. From corporate campuses to vibrant community spaces, we bring our signature blend of artistic vision and professional excellence to every commercial project.',
-    bodyNew: "Office properties, retail centers and HOA common areas across Loudoun and Fairfax counties, maintained on a schedule we build from a walk of your property. The entrance your tenants and residents see every morning stays the way it should.",
+    bodyNew: "We maintain office properties, retail centers, places of religion, and HOA common areas across Loudoun, Fairfax, and Prince William counties. We walk the property with you to understand which areas need attention and how often they need care.",
+    headingNew: 'Commercial Landscaping',
     img: cdnToLocal('/media/6808afe22b48076cc8e63cef/682313a1105c47482807f99e_commercial-signature-img (1).webp'),
     alt: 'Commercial landscape maintenance in Northern Virginia',
     href: '/commercial-landscape-maintenance-virginia',
@@ -34,7 +35,8 @@ const SERVICES = [
   {
     heading: 'Hardscape Design Services',
     body: 'Our hardscapes are designed to be visually stunning and functional, and built to last a lifetime.',
-    bodyNew: "Patios, walkways, retaining walls, steps and fire features, designed and built by our own crews. We spend the time on the base you'll never see, because that is what keeps the surface level for years.",
+    bodyNew: "We design and build patios, walkways, retaining walls, steps, and fire features. We’ll walk the property with you and talk through the details, from the path you take to the back door to how much room you’d like around the patio table.",
+    headingNew: 'Patios & Hardscaping',
     img: cdnToLocal('/media/6808afe22b48076cc8e63cef/6889b8bb276774b7c21ff399_Katie Bird Pool 5.jpg'),
     alt: 'Hardscape patio and stonework installation in Northern Virginia',
     href: '/hardscape-northern-virginia',
@@ -42,7 +44,8 @@ const SERVICES = [
   {
     heading: 'Landscape Maintenance Services',
     body: 'Transform your outdoor space into a living masterpiece that evolves beautifully through every season. Our curated maintenance packages ensure your landscape receives precisely what it needs, when it needs it.',
-    bodyNew: "Mowing, bed care, mulch and seasonal cleanups on a set schedule, so the property looks cared for all year. Spring cleanups start in February, so beds are ready before new growth comes in.",
+    bodyNew: "Your property’s needs change with the seasons. From feeding the lawn to tending the beds and clearing fall leaves, we handle the upkeep so you can spend more time enjoying your yard.",
+    headingNew: 'Landscape Maintenance Services',
     img: cdnToLocal('/media/6808afe22b48076cc8e63cef/6822f6271cbe1867ff2caf42_MP-header-img-1 (1).webp'),
     alt: 'Year-round landscape maintenance services in Northern Virginia',
     href: '/landscape-maintenance-northern-virginia',
@@ -50,7 +53,8 @@ const SERVICES = [
   {
     heading: 'Landscape Lighting Design',
     body: 'Transform your property into an enchanting evening retreat with artfully designed landscape lighting.',
-    bodyNew: "Low-voltage lighting for paths, steps, trees and the front of the house. The yard you enjoy by day still works after dark, and the walk to the door is easier to see.",
+    bodyNew: "We plan outdoor lighting around the way you use your yard after dark. Along the walk to your front door, we plan the light position so guests can see their way without glare. To bring out the texture of a stone wall, we choose the beam angle, brightness, and warmth of the light to suit the stone.",
+    headingNew: 'Outdoor Lighting',
     img: cdnToLocal('/media/6808afe22b48076cc8e63cef/680f2d0d1148d166273a6347_design-1.webp'),
     alt: 'Professional landscape lighting design for outdoor spaces',
     href: '/landscape-lighting-northern-virginia',
@@ -58,7 +62,8 @@ const SERVICES = [
   {
     heading: 'Ponds & Water Features',
     body: 'Transform your outdoor sanctuary with the timeless allure of moving water. From meditative koi ponds to dramatic waterfalls, we craft water features that engage all the senses and create year-round interest in your landscape.',
-    bodyNew: "Ponds, waterfalls and fountains, built new or rebuilt when an older one starts to leak. We look at the liner, pump and edging first, because that is usually where an older pond gives out.",
+    bodyNew: "We design and build ponds, waterfalls, and fountains that bring the sound of moving water to the places people gather, from backyard patios to shared courtyards.",
+    headingNew: 'Water Features',
     img: cdnToLocal('/media/6808afe22b48076cc8e63cef/682321dd71e368222af56712_pw-header-img-1 (1).webp'),
     alt: 'Custom pond and water feature installation in Northern Virginia',
     href: '/water-features-northern-virginia',
@@ -66,7 +71,8 @@ const SERVICES = [
   {
     heading: 'Drainage & Erosion Control',
     body: 'Where art meets engineering, we transform water challenges into opportunities for landscape enhancement. Our expertise ensures your property remains beautiful and structurally sound through every season.',
-    bodyNew: "Standing water, washed-out mulch and a lawn that never dries usually trace back to one cause we can find on a site visit. We fix the cause first, then the landscape on top of it.",
+    bodyNew: "Maybe one corner of your lawn stays soggy for days after a storm, or you keep finding mulch washed across the walkway. We look at how water moves through your yard and recommend ways to guide it away from trouble spots so your lawn can dry out and your mulch stays in the beds.",
+    headingNew: 'Drainage & Erosion Control',
     img: cdnToLocal('/media/6808afe22b48076cc8e63cef/68247d8f31ffd45cf0a28ba9_dec-header-img-2 (1).webp'),
     alt: 'Drainage solution and erosion control landscaping in Northern Virginia',
     href: '/drainage-solutions-northern-virginia',
@@ -249,7 +255,7 @@ export default function ServicesGrid() {
                     className="text-cream mb-2 !font-sans !font-normal !not-italic"
                     style={{ fontSize: '2rem', lineHeight: 1.15 }}
                   >
-                    {svc.heading}
+                    <V c={svc.heading} n={svc.headingNew} />
                   </h3>
                   <p className="text-cream/90 leading-relaxed"><V c={svc.body} n={svc.bodyNew} /></p>
                 </div>
