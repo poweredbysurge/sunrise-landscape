@@ -73,6 +73,45 @@ const nextConfig: NextConfig = {
       { source: '/blog/landscaping-in-northern-virginia-what-grows-best-and-how-to-plan-your-yard', destination: '/landscape-planting-northern-virginia', permanent: true },
       { source: '/blogs/get-your-outdoor-space-winter-ready-build-the-perfect-cozy-escape', destination: '/blogs/fire-pit-installation', permanent: true },
       { source: '/blogs/get-your-outdoor-space-winter-ready-build-the-perfect-cozy-escape-2', destination: '/blogs/fire-pit-installation', permanent: true },
+
+      // Dec 2026: found in Ahrefs Bot Analytics. Bots (Googlebot, GPTBot, Bing,
+      // Applebot) still request these old WordPress/Webflow URLs and got 404s.
+
+      // Old WordPress dated blog posts
+      { source: '/:y(\\d{4})/:m(\\d{2})/:d(\\d{2})/snow-removal-northern-virginia', destination: '/commercial-snow-removal-virginia', permanent: true },
+      { source: '/:y(\\d{4})/:m(\\d{2})/:d(\\d{2})/landscape-lighting-installation/:rest*', destination: '/landscape-lighting-northern-virginia', permanent: true },
+      { source: '/:y(\\d{4})/:m(\\d{2})/:d(\\d{2})/northern-virginia-landscape-lighting', destination: '/landscape-lighting-northern-virginia', permanent: true },
+      { source: '/:y(\\d{4})/:m(\\d{2})/:d(\\d{2})/preparing-your-landscape-for-winter', destination: '/blogs/year-round-landscape-maintenance-northern-virginia', permanent: true },
+      { source: '/:y(\\d{4})/:m(\\d{2})/:d(\\d{2})/solving-drainage-and-erosion-issues-in-your-landscape', destination: '/drainage-solutions-northern-virginia', permanent: true },
+      { source: '/:y(\\d{4})/:m(\\d{2})/:d(\\d{2})/hardscaping-ashburn-and-leesburg-va', destination: '/hardscape-northern-virginia', permanent: true },
+      { source: '/:y(\\d{4})/:m(\\d{2})/:d(\\d{2})/how-to-make-grass-greener', destination: '/lawn-care-northern-virginia', permanent: true },
+      // Any other dated post goes to the blog index
+      { source: '/:y(\\d{4})/:m(\\d{2})/:d(\\d{2})/:rest*', destination: '/blog', permanent: true },
+
+      // Old category and tag archives
+      { source: '/category/drainage', destination: '/drainage-solutions-northern-virginia', permanent: true },
+      { source: '/category/firepits', destination: '/patio-fire-pit-leesburg-ashburn-great-falls', permanent: true },
+      { source: '/category/outdoor-living-space', destination: '/outdoor-living-spaces-northern-virginia', permanent: true },
+      { source: '/category/:rest*', destination: '/blog', permanent: true },
+      { source: '/tag/:rest*', destination: '/blog', permanent: true },
+
+      // Old service and page slugs
+      { source: '/about', destination: '/about-us', permanent: true },
+      { source: '/landscape-design', destination: '/outdoor-living-spaces-northern-virginia', permanent: true },
+      { source: '/landscape-design-build', destination: '/outdoor-living-spaces-northern-virginia', permanent: true },
+      { source: '/landscape-maintenance', destination: '/landscape-maintenance-northern-virginia', permanent: true },
+      { source: '/maintenance', destination: '/landscape-maintenance-northern-virginia', permanent: true },
+      { source: '/full-service-mowing-and-lawn-care-packages-great-falls-reston-leesburg-ashburn-mclean-vienna-oakton-aldie', destination: '/landscape-maintenance-northern-virginia', permanent: true },
+      { source: '/spring-services-reston-virginia', destination: '/landscape-maintenance-northern-virginia', permanent: true },
+      { source: '/drainage-and-erosion-control', destination: '/drainage-solutions-northern-virginia', permanent: true },
+      { source: '/hardscape-and-structures-northern-virginia', destination: '/hardscape-northern-virginia', permanent: true },
+      { source: '/breast-cancer-awareness-month', destination: '/blog', permanent: true },
+      { source: '/favicon.ico', destination: '/icon.png', permanent: true },
+
+      // Blog posts live under /blogs/; bots also ask for /blog/<slug>. Keep last so
+      // the specific /blog/ rules above win.
+      { source: '/blog/outdoor-living-spaces-northern-virginia', destination: '/outdoor-living-spaces-northern-virginia', permanent: true },
+      { source: '/blog/:slug', destination: '/blogs/:slug', permanent: true },
     ]
   },
   images: {
