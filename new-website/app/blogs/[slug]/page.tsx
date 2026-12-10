@@ -12,6 +12,9 @@ function demoteBodyH1(html: string): string {
   return html.replace(/<h1(\s[^>]*)?>/gi, '<h2$1>').replace(/<\/h1>/gi, '</h2>')
 }
 
+// Unknown slugs return a 404 instead of a 500 (bots requested /service-areas/null).
+export const dynamicParams = false
+
 export async function generateStaticParams() {
   return getAllBlogSlugs().map((slug) => ({ slug }))
 }

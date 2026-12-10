@@ -107,6 +107,18 @@ const nextConfig: NextConfig = {
       { source: '/hardscape-and-structures-northern-virginia', destination: '/hardscape-northern-virginia', permanent: true },
       { source: '/breast-cancer-awareness-month', destination: '/blog', permanent: true },
       { source: '/favicon.ico', destination: '/icon.png', permanent: true },
+      // Round 2 (Dec 10 bot log): more old Webflow slugs still requested
+      { source: '/our-work', destination: '/outdoor-living-spaces-northern-virginia', permanent: true },
+      { source: '/refer-a-friend', destination: '/contact', permanent: true },
+      { source: '/landscaping-jobs-northern-va-leesburg-ashburn-sterling', destination: '/career', permanent: true },
+      { source: '/landscaping-packages-leesburg-reston-great-falls-ashburn-vienna-va', destination: '/landscape-maintenance-northern-virginia', permanent: true },
+      { source: '/outdoor-fire-pits-patios-walkways-retaining-walls-ashburn-leesburg-reston-great-falls-mclean-vienna', destination: '/patio-fire-pit-leesburg-ashburn-great-falls', permanent: true },
+      { source: '/spring-fall-clean-ups', destination: '/landscape-maintenance-northern-virginia', permanent: true },
+      { source: '/fall_landscaping_northern_virginia', destination: '/landscape-maintenance-northern-virginia', permanent: true },
+      { source: '/lawn-care-fairfax-loudoun-county', destination: '/lawn-care-northern-virginia', permanent: true },
+      { source: '/landscape-lighting-reston-virginia', destination: '/landscape-lighting-northern-virginia', permanent: true },
+      { source: '/landscape-and-gardens/landscaping-company-herndon', destination: '/service-areas/landscaping-herndon-va', permanent: true },
+      { source: '/landscape-and-gardens/:rest*', destination: '/landscape-planting-northern-virginia', permanent: true },
 
       // Blog posts live under /blogs/; bots also ask for /blog/<slug>. Keep last so
       // the specific /blog/ rules above win.
