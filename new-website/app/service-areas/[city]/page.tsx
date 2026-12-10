@@ -10,6 +10,9 @@ import FaqAccordion from '@/components/FaqAccordion'
 import { cityExpansions } from '@/lib/cityExpansions'
 import FromOurBlog, { BLOG_ART } from '@/components/FromOurBlog'
 
+// Unknown slugs return a 404 instead of a 500 (bots requested /service-areas/null).
+export const dynamicParams = false
+
 export async function generateStaticParams() {
   return getAllServiceAreaSlugs().map((city) => ({ city }))
 }
